@@ -1,0 +1,97 @@
+{
+    "execution_timestamp": "2026-06-30T18:34:02.809628",
+    "search_query": "vivo phone",
+    "total_items_scraped": 10,
+    "results": [
+        {
+            "website": "Amazon",
+            "scraped_model_name": "vivo T5x 5G (Cyber Green, 6GB RAM, 128GB Storage) | 50MP AI Dual Camera | 32MP Selfie | 6.76\" FHD+ Display | 7200mAh Battery | Dimensity 7400-Turbo Processor | Fast Charging | Dual SIM Smartphone",
+            "price": "22999",
+            "overall_rating": "4.1",
+            "total_number_of_feedback": "110",
+            "product_url": "https://www.amazon.in/vivo-Dimensity-7400-Turbo-Processor-Smartphone/dp/B0GTTXP6WF",
+            "extracted_reviews": []
+        },
+        {
+            "website": "Amazon",
+            "scraped_model_name": "vivo Y11 5G (Cosmic Gold, 4GB RAM, 64GB Storage) with No Cost EMI/Additional Exchange Offers",
+            "price": "14999",
+            "overall_rating": "3.7",
+            "total_number_of_feedback": "46",
+            "product_url": "https://www.amazon.in/vivo-Cosmic-Storage-Additional-Exchange/dp/B0H2Z7HR9C",
+            "extracted_reviews": []
+        },
+        {
+            "website": "Amazon",
+            "scraped_model_name": "vivo Y11 5G (Mystic Blue, 4GB RAM, 64GB Storage) with No Cost EMI/Additional Exchange Offers",
+            "price": "14999",
+            "overall_rating": "3.7",
+            "total_number_of_feedback": "46",
+            "product_url": "https://www.amazon.in/vivo-Cosmic-Storage-Additional-Exchange/dp/B0H2Z9JL52",
+            "extracted_reviews": []
+        },
+        {
+            "website": "Amazon",
+            "scraped_model_name": "vivo Y11 5G (Sunrise Gold, 4GB RAM, 64GB Storage) with No Cost EMI/Additional Exchange Offers",
+            "price": "15749",
+            "overall_rating": "3.7",
+            "total_number_of_feedback": "46",
+            "product_url": "https://www.amazon.in/vivo-Cosmic-Storage-Additional-Exchange/dp/B0GTBX7CMJ",
+            "extracted_reviews": []
+        },
+        {
+            "website": "Amazon",
+            "scraped_model_name": "iQOO Z10R 5G (Moonstone, 8GB RAM, 128GB Storage) | 32MP 4K Selfie Camera | Quad-Curved AMOLED Display | Dimensity 7400 Processor with 750K+ AnTuTu",
+            "price": "22999",
+            "overall_rating": "4.4",
+            "total_number_of_feedback": "4762",
+            "product_url": "https://www.amazon.in/iQOO-Moonstone-Quad-Curved-Dimensity-Processor/dp/B0FHB5982P",
+            "extracted_reviews": []
+        },
+        {
+            "website": "Flipkart",
+            "scraped_model_name": "vivo T5 Pro 5G (Glacier Blue, 256 GB) (8 GB RAM)",
+            "price": "32999",
+            "overall_rating": "4.5",
+            "total_number_of_feedback": "395",
+            "product_url": "https://www.flipkart.com/vivo-t5-pro-5g-glacier-blue-128-gb/p/itma21e2e09d4493",
+            "extracted_reviews": []
+        },
+        {
+            "website": "Flipkart",
+            "scraped_model_name": "vivo X200T (Stellar Black, 512 GB) (12 GB RAM)",
+            "price": "59999",
+            "overall_rating": "4.6",
+            "total_number_of_feedback": "471",
+            "product_url": "https://www.flipkart.com/vivo-x200t-stellar-black-256-gb/p/itm1b8452d68859b",
+            "extracted_reviews": []
+        },
+        {
+            "website": "Flipkart",
+            "scraped_model_name": "vivo T5x 5G (Star Silver, 256 GB) (8 GB RAM)",
+            "price": "22999",
+            "overall_rating": "4.4",
+            "total_number_of_feedback": "163",
+            "product_url": "https://www.flipkart.com/vivo-t5x-5g-cyber-green-256-gb/p/itm7da8aa253e72b",
+            "extracted_reviews": []
+        },
+        {
+            "website": "Flipkart",
+            "scraped_model_name": "vivo T5x 5G (Star Silver, 256 GB) (8 GB RAM)",
+            "price": "22999",
+            "overall_rating": "4.4",
+            "total_number_of_feedback": "266",
+            "product_url": "https://www.flipkart.com/vivo-t5x-5g-cyber-green-128-gb/p/itm7da8aa253e72b",
+            "extracted_reviews": []
+        },
+        {
+            "website": "Flipkart",
+            "scraped_model_name": "vivo T4 Lite 5G (Prism Blue 2026, 64 GB) (4 GB RAM)",
+            "price": "14999",
+            "overall_rating": "4.3",
+            "total_number_of_feedback": "494",
+            "product_url": "https://www.flipkart.com/vivo-t4-lite-5g-prism-blue-2026-4gb-64gb/p/itm49fb53d099f3c",
+            "extracted_reviews": []
+        }
+    ]
+}
